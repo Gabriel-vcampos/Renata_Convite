@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="pt-BR" class="h-full">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Renata & Renato — 45 Anos</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body class="h-full">
+  <div id="app" class="h-full w-full flex items-center justify-center main-bg" style="overflow: hidden;">
+
+    <!-- Título GRATIDÃO ao fundo -->
+    <div class="gratidao-bg" aria-hidden="true">GRATIDÃO</div>
+
+    <!-- Partículas douradas flutuantes -->
+    <div class="floating-particles" id="particle-container"></div>
+
+    <!-- ===== TELA DO ENVELOPE ===== -->
+    <div id="envelope-screen" class="envelope-container relative">
+      <div class="envelope" id="envelope">
+        <div class="envelope-body"></div>
+        <div class="envelope-inner">
+          <span class="envelope-inner-text">Com amor...</span>
+        </div>
+        <div class="envelope-flap"></div>
+        <div class="seal-container" id="seal-trigger">
+          <div class="seal">
+            <div class="seal-number">45</div>
+            <div class="seal-shine"></div>
+          </div>
+        </div>
+      </div>
+      <p class="hint-text" id="hint-text">✦ Toque no selo para abrir ✦</p>
+    </div>
+
+    <!-- ===== CONVITE ABERTO ===== -->
+    <div class="invite-card" id="invite-card">
+      <div class="invite-content">
+
+        <!-- Ornamento superior -->
+        <div class="ornament-top" aria-hidden="true">
+          <span>✦</span><span class="ornament-line"></span><span>✦</span>
+        </div>
+
+        <!-- Botão fechar -->
+        <button class="close-btn" id="close-invite" aria-label="Fechar convite">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+
+        <!-- Conteúdo -->
+        <div class="invite-text">
+          <p class="invite-subtitle-top">Você está convidado para celebrar</p>
+
+          <h1 class="invite-names">Renata<br><span class="invite-names-e">&amp;</span><br>Renato</h1>
+
+          <div class="age-badge">
+            <span class="age-number">45</span>
+            <span class="age-label">anos</span>
+          </div>
+
+          <div class="divider-gold"></div>
+
+          <p class="invite-message">
+            Dois corações que nasceram juntos,<br>
+            que cresceram lado a lado<br>
+            e que agora celebram, em família,<br>
+            a beleza de completar 45 anos.
+          </p>
+
+          <div class="divider-gold"></div>
+
+          <div class="event-details">
+            <p class="event-date">05 de Abril de 2025</p>
+            <p class="event-time">às 12:00h</p>
+            <p class="event-address">
+              Rua Almirante Tamandaré<br>
+              Nova Cidade, Nilópolis — RJ<br>
+              CEP 26530-150
+            </p>
+          </div>
+
+          <a
+            href="https://www.google.com/maps/place/R.+Alm.+Tamandar%C3%A9+-+Nova+Cidade,+Nil%C3%B3polis+-+RJ,+26530-150/@-22.7990637,-43.4175451,17z/data=!3m1!4b1!4m6!3m5!1s0x9966afbf1f7ba5:0x711cbd2c4be49a23!8m2!3d-22.7990687!4d-43.4149702!16s%2Fg%2F1ymwpndfm?entry=ttu&g_ep=EgoyMDI2MDMyNC4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="location-btn"
+          >
+            <svg class="location-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+            </svg>
+            Ver no Mapa
+          </a>
+        </div>
+
+        <!-- Ornamento inferior -->
+        <div class="ornament-bottom" aria-hidden="true">
+          <span>✦</span><span class="ornament-line"></span><span>✦</span>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
